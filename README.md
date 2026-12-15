@@ -70,3 +70,4 @@ Preferences live under %APPDATA%\Luxion\KeyShot2025 on Windows. The 2024 folder 
 KeyShot is a trademark of Luxion ApS. This page describes the Windows release of Luxion KeyShot 2025 and is not affiliated with or endorsed by Luxion. Feature availability can differ between license tiers and graphics hardware.
 
 <!-- m:b84b61b150 -->
+
